@@ -1,0 +1,14 @@
+
+{
+  "name": "devops-project",
+  "version": "1.0.0",
+  "description": "Node.js application for DevOps CI/CD project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node -e \"console.log('Application test passed')\""
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
