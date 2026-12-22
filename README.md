@@ -359,6 +359,10 @@ output
 
 ![](images/Screenshot%202026-12-22%20213950.png)
 
+- image pushed on docker hub
+
+![](images/auto-img-push-dockerhub.png)
+
 Author 
 
 Vaidehi Gawde
